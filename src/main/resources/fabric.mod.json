@@ -1,0 +1,29 @@
+{
+    "schemaVersion":1,
+    "id":"dimensionmanager",
+    "version":"${version}",
+    "name":"Dimension Manager",
+    "description":"Dimension Manager mod by UwU_Snek",
+    "authors":[ "UwU_Snek" ],
+    "contact":{},
+    "license":"MIT",
+    "icon":"assets/dimensionmanager/icon.png",
+    "environment":"*",
+    "entrypoints":{
+        "main":[
+            "com.snek.dimensionmanager.DimensionManager"
+        ]
+    },
+    "mixins":[
+        "dimensionmanager.mixins.json"
+    ],
+    "depends": {
+        "java": ">=17",
+        "minecraft": "~1.20.1",
+        "fabricloader": ">=0.16.10",
+        "fabric-api": "*",
+        "frameworklib": ">=1.0.0",
+        "frameworkconfig": ">=1.0.0"
+    },
+    "suggests":{}
+}
